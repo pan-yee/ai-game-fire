@@ -9,6 +9,8 @@
 - **Cloudflare Pages**：https://ai-game-fire.pages.dev/
 - **itch.io（已公开上线 · HTML5 网页直玩）**：https://pan-yee.itch.io/starfire-grid-xeno-frontier
 - **Game Jolt（已公开上线 · HTML5 网页直玩）**：https://gamejolt.com/games/starfire-grid-xeno-frontier/1125218
+- **TapTap 小游戏（审核中 · App ID `1124941`）**：https://developer.taptap.cn/v3/550617/app/1124941/store/update （版本 `V-20261203` · 小游戏包 `690316` 已绑定 · 10/10 资料与 12+/AI/隐私资质已提交审核）
+- **CrazyGames（Draft · QA 已就绪）**：https://developer.crazygames.com/games/f25e77f0-be22-4f20-860e-46a5577db7a9 （21 文件扁平 H5 包已上传，待桌面浏览器点击 `Go to QA → Continue` 解锁 Details）
 - **全平台发布包与原声母带下载（微信 / 抖音 / 小红书 / TapTap / itch.io / CrazyGames）**：[GitHub Release v1.0.0](https://github.com/pan-yee/ai-game-fire/releases/tag/v1.0.0)
 
 ## 核心商业化特色

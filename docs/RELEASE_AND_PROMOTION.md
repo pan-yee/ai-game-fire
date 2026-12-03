@@ -17,10 +17,10 @@
 | **微信小游戏** | `minigame/` (`wechat-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 微信开发者工具导入 `minigame/` 或填入真实 AppID 后执行 `npm run upload:wechat` |
 | **抖音小游戏** | `douyin-minigame/` (`douyin-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 字节开发者工具导入 `douyin-minigame/`，已集成 `tt` 激励广告与分享接口 |
 | **小红书小游戏** | `dist-platforms/xiaohongshu/` (`xiaohongshu-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 执行 `npm run build:xiaohongshu` / `npm run upload:xiaohongshu` |
-| **TapTap 小游戏** | App ID `1124941` · `release/taptap-h5-1.0.0.zip` | **2.19 MB** | **商店资料 10/10 已齐全（图标+1920×1080宣传图+5张竖屏截图已传）** | [TapTap 后台](https://developer.taptap.cn/v3/550617/app/1124941/store/update) 确认上传 `taptap-h5-1.0.0.zip` 并开通小游戏资质后提交审核 |
+| **TapTap 小游戏** | App ID `1124941` · 包 ID `690316` (`taptap-h5-1.0.0.zip`) | **2.14 MB** | **审核中（版本 `V-20261203` · 过审后立即发布）** | [TapTap 后台](https://developer.taptap.cn/v3/550617/app/1124941/store/update) 协议已签、10/10 商店图包+小游戏包+AI/12+适龄/隐私声明均已提审 |
 | **itch.io** | Project `5506953` · `starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **已公开上线（HTTP 200 · 450×800 网页直玩）** | https://pan-yee.itch.io/starfire-grid-xeno-frontier |
 | **Game Jolt** | Game `1125218` · `starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **已公开上线（HTTP 200 · 450×800 网页直玩）** | https://gamejolt.com/games/starfire-grid-xeno-frontier/1125218 |
-| **CrazyGames** | `f25e77f0-be22-4f20-860e-46a5577db7a9` | **2.20 MB** | **21 文件扁平 H5 包已上传 & QA 预检通过（Draft）** | [CrazyGames 后台](https://developer.crazygames.com/games/f25e77f0-be22-4f20-860e-46a5577db7a9) 在桌面浏览器点 Continue 进入 Details 填报封面与提交 |
+| **CrazyGames** | `f25e77f0-be22-4f20-860e-46a5577db7a9` | **2.20 MB** | **Step 1 完成（21 扁平文件已传）& QA 可玩（Draft）** | [CrazyGames 后台](https://developer.crazygames.com/games/f25e77f0-be22-4f20-860e-46a5577db7a9) 需在桌面 Chrome/Edge 点击 `Go to QA → Continue` 跨源回传后解锁 Details 并上传 `release/promo/cg-*.jpg` 提交 |
 
 ---
 
@@ -64,9 +64,12 @@ npm run upload:xiaohongshu
 ---
 
 ## 4. 商店图包清单 (`release/promo/`)
-1. `og-cover.jpg`（`1200×630`）：OpenGraph / CrazyGames / Game Jolt 横版封面
+1. `og-cover.jpg`（`1200×630`）：OpenGraph / 社媒分享横版封面
 2. `itch-cover.jpg`（`630×500`）：itch.io 标准商店封面
 3. `icon-512.png`（`512×512`）：微信 / 抖音 / 小红书 / TapTap / PWA 方形应用图标
 4. `xhs-cover.jpg`（`900×1200`）：小红书 3:4 竖版封面
-5. `screenshots/01-lobby.png` ~ `05-commercial-art-gallery.png`：5 张实机高清截图（大厅、武装图鉴、升级三选一、熔核+钻机实机战斗、5张商业原画画廊）
-6. `canvas/assets/audio/bgm_battle_master.mp3` & `bgm_lobby_master.mp3`：由 **Lyria 3.5** 生成的 3 分钟完整无损原声母带（同步附于 GitHub Release `v1.0.0`）
+5. `banner-1920x1080.jpg`（`1920×1080`）：TapTap / Game Jolt 16:9 宣传头图
+6. `cg-landscape-16x9.jpg`（`1920×1080`）、`cg-portrait-2x3.jpg`（`800×1200`）、`cg-square-1x1.jpg`（`800×800`）：CrazyGames 三规格官方封面图包
+7. `screenshots/01-lobby.png` ~ `05-commercial-art-gallery.png`：5 张实机高清截图（大厅、武装图鉴、升级三选一、熔核+钻机实机战斗、5张商业原画画廊）
+8. `taptap-screenshots/tap-shot-01.png` ~ `tap-shot-05.png`：5 张 TapTap 专用 `720×1280` 竖屏商店实机截图
+9. `canvas/assets/audio/bgm_battle_master.mp3` & `bgm_lobby_master.mp3`：由 **Lyria 3.5** 生成的 3 分钟完整无损原声母带（同步附于 GitHub Release `v1.0.0`）
