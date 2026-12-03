@@ -2,11 +2,13 @@
 
 100% 原创科幻竖屏 9:16 站桩肉鸽弹幕闯关游戏 —— 参照《喵塔叠叠乐》全平台商业化发布体系构建，完整集成 **5 大主线关卡 + 无尽星渊**、**6 大原创武装 23 项质变词条**、**机甲四大芯片纳米洗练**、**7 大 IAA 激励广告商业接口**，以及由 **OhMyGame Studio** 驱动的 **Lyria 3.5 科幻原声配乐** 与 **Gemini 3.8 Flash TTS 中文战术语音**。
 
-## 在线试玩（三云容灾 · 即点即玩）
+## 在线试玩（五端线上直玩 · 三云容灾）
 
 - **GitHub Pages**：https://pan-yee.github.io/ai-game-fire/
 - **Netlify**：https://starfire-panyee.netlify.app/
 - **Cloudflare Pages**：https://ai-game-fire.pages.dev/
+- **itch.io（已公开上线 · HTML5 网页直玩）**：https://pan-yee.itch.io/starfire-grid-xeno-frontier
+- **Game Jolt（已公开上线 · HTML5 网页直玩）**：https://gamejolt.com/games/starfire-grid-xeno-frontier/1125218
 - **全平台发布包与原声母带下载（微信 / 抖音 / 小红书 / TapTap / itch.io / CrazyGames）**：[GitHub Release v1.0.0](https://github.com/pan-yee/ai-game-fire/releases/tag/v1.0.0)
 
 ## 核心商业化特色

@@ -17,9 +17,10 @@
 | **微信小游戏** | `minigame/` (`wechat-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 微信开发者工具导入 `minigame/` 或填入真实 AppID 后执行 `npm run upload:wechat` |
 | **抖音小游戏** | `douyin-minigame/` (`douyin-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 字节开发者工具导入 `douyin-minigame/`，已集成 `tt` 激励广告与分享接口 |
 | **小红书小游戏** | `dist-platforms/xiaohongshu/` (`xiaohongshu-minigame-1.0.0.zip`) | **2.25 MB / 4 MB** | **打包与 4MB 预算校验通过** | 执行 `npm run build:xiaohongshu` / `npm run upload:xiaohongshu` |
-| **TapTap 小游戏** | `release/taptap-h5-1.0.0.zip` | **2.19 MB** | **标准 H5 ZIP 已生成（挂 GitHub Release）** | TapTap 开发者中心上传 `taptap-h5-1.0.0.zip`，竖屏 `450×800` |
-| **itch.io / Game Jolt** | `release/starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **海外零外链 H5 ZIP 与封面已就绪** | 上传 ZIP（勾选 `Play in browser`，Viewport `450×800`）+ `release/promo/itch-cover.jpg` |
-| **CrazyGames / Poki** | `release/starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **零外链离线 H5 包与 5 张实机截图就绪** | 上传 ZIP + `release/promo/og-cover.jpg`、`icon-512.png` 与 5 张实机截图 |
+| **TapTap 小游戏** | App ID `1124941` · `release/taptap-h5-1.0.0.zip` | **2.19 MB** | **商店资料 10/10 已齐全（图标+1920×1080宣传图+5张竖屏截图已传）** | [TapTap 后台](https://developer.taptap.cn/v3/550617/app/1124941/store/update) 确认上传 `taptap-h5-1.0.0.zip` 并开通小游戏资质后提交审核 |
+| **itch.io** | Project `5506953` · `starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **已公开上线（HTTP 200 · 450×800 网页直玩）** | https://pan-yee.itch.io/starfire-grid-xeno-frontier |
+| **Game Jolt** | Game `1125218` · `starfire-grid-h5-1.0.0.zip` | **2.19 MB** | **已公开上线（HTTP 200 · 450×800 网页直玩）** | https://gamejolt.com/games/starfire-grid-xeno-frontier/1125218 |
+| **CrazyGames** | `f25e77f0-be22-4f20-860e-46a5577db7a9` | **2.20 MB** | **21 文件扁平 H5 包已上传 & QA 预检通过（Draft）** | [CrazyGames 后台](https://developer.crazygames.com/games/f25e77f0-be22-4f20-860e-46a5577db7a9) 在桌面浏览器点 Continue 进入 Details 填报封面与提交 |
 
 ---
 
