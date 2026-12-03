@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "durationMs": 5810,
+    "sampleRate": 24000,
+    "channels": 1,
+    "codec": "pcm-s16",
+    "providerRequestId": "v1_ChdsQThSYTlqUE92UG55dE1QLXVUZzhBVRIXbEE4UmE5alBPdlBueXRNUC11VGc4QVU"
+  },
+  "request": {
+    "language": "zh-CN",
+    "style": "Urgent, dramatic, crisp Chinese sci-fi tactical commander battle announcement with authoritative military energy",
+    "output": {
+      "format": "wav"
+    },
+    "prompt": "警报！侦测到高能异星母巢巨兽接近，星际火力网全功率启动！",
+    "kind": "speech",
+    "model": {
+      "provider": "plugin.pan-yee.google-ai-studio.google-ai-studio",
+      "id": "gemini-3.8-flash-tts"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.netlify/
+dist/
+dist-platforms/
+release/*.zip
+release/portal-h5/
+release/taptap-h5/
+release/wechat-fortified-*/
+*.key
+*.pem
+project.private.config.json
+.DS_Store
+Thumbs.db

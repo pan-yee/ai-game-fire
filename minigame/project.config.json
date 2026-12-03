@@ -1,0 +1,14 @@
+{
+  "description": "星际火力网：异星防线 — 微信小游戏发布包",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "game",
+  "libVersion": "3.7.0",
+  "appid": "touristappid",
+  "projectname": "starfire-grid-wechat"
+}

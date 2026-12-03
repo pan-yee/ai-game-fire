@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "durationMs": 4150,
+    "sampleRate": 24000,
+    "channels": 1,
+    "codec": "pcm-s16",
+    "providerRequestId": "v1_ChdtZzhSYTZuc0V1bmd5dE1QM0ozSnVBWRIXbWc4UmE2bnNFdW5neXRNUDNKM0p1QVk"
+  },
+  "request": {
+    "language": "zh-CN",
+    "style": "Confident, triumphant, crisp Chinese sci-fi tactical commander victory commendation",
+    "output": {
+      "format": "wav"
+    },
+    "prompt": "异星防线坚守成功！干得漂亮，指挥官！",
+    "kind": "speech",
+    "model": {
+      "provider": "plugin.pan-yee.google-ai-studio.google-ai-studio",
+      "id": "gemini-3.8-flash-tts"
+    }
+  }
+}

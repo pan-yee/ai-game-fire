@@ -1,0 +1,21 @@
+{
+  "watermark": {
+    "name": "星际火力网代码水印",
+    "files": [
+      "game.js",
+      "PlatformManager.js"
+    ]
+  },
+  "obfuscation": {
+    "name": "星际火力网核心代码混淆",
+    "tasks": [
+      {
+        "level": 2,
+        "files": [
+          "game.js",
+          "PlatformManager.js"
+        ]
+      }
+    ]
+  }
+}
